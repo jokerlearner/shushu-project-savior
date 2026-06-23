@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目助手"
+  short_description: "阅读项目源码与架构，生成图解式中文学习笔记和图片素材"
+  default_prompt: "Use $project-assistant to study this project and write a diagram-rich Chinese learning note."
